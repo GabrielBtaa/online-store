@@ -36,5 +36,15 @@ Projeto desenvolvido como **atividade acadêmica**, com o objetivo de:
 
 ---
 
-## 📂 Estrutura do Projeto
+## 🖼️ Preview do Projeto
+
+> ![Tela inicial da loja](img/projetofoto1.png)
+
+---
+
+## 🌐 Projeto Online
+
+Acesse o projeto em funcionamento:  
+🔗 
+
 
